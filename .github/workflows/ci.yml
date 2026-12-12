@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python-and-c:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install numpy matplotlib imageio pillow pytest
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Unit tests (sensor model, detectors, C port parity)
+        run: pytest -q
+      - name: Smoke run of the full pipeline
+        run: python scripts/run_all.py --quick
+        env:
+          MPLBACKEND: Agg
+
+  firmware:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build host harness with warnings as errors
+        run: make -C firmware tof_host
+      - name: Cross-compile for Cortex-M4 and report size
+        run: |
+          sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi
+          make -C firmware size

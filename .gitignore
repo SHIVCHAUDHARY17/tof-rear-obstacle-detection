@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+firmware/tof_host
+firmware/*.o
+results/c_parity_ci.json
+*.egg-info/
+.venv/

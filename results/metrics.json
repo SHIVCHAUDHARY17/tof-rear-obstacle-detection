@@ -1,0 +1,764 @@
+{
+  "n_train_sequences": 900,
+  "n_train_frames": 54422,
+  "n_test_sequences": 384,
+  "n_test_frames": 23418,
+  "ml_params": 54338,
+  "by_condition": {
+    "night": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.7994832041343669,
+        "recall_critical": 0.9743589743589743,
+        "false_alarm": 0.0,
+        "mae_m": 0.0536270975187852,
+        "p95_m": 0.09675975178852217,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.8718346253229974,
+        "recall_critical": 0.9230769230769231,
+        "false_alarm": 0.008638211382113821,
+        "mae_m": 0.08763413166745421,
+        "p95_m": 0.2267644047737118,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 1,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.8888888888888888,
+        "recall_critical": 0.9340659340659341,
+        "false_alarm": 0.007113821138211382,
+        "mae_m": 0.11702028186111012,
+        "p95_m": 0.2533980695406594,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 1,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    },
+    "overcast": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.7111111111111111,
+        "recall_critical": 0.9652014652014652,
+        "false_alarm": 0.0,
+        "mae_m": 0.057868128819266076,
+        "p95_m": 0.09704702377830349,
+        "first_detection_m": 2.2666666666666666,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.8160206718346253,
+        "recall_critical": 0.9065934065934066,
+        "false_alarm": 0.003556910569105691,
+        "mae_m": 0.0970122179194595,
+        "p95_m": 0.26299139777819336,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 2,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.8625322997416021,
+        "recall_critical": 0.9230769230769231,
+        "false_alarm": 0.019817073170731708,
+        "mae_m": 0.11567351482146404,
+        "p95_m": 0.27870925267537416,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 2,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    },
+    "direct sun": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.6124031007751938,
+        "recall_critical": 0.9468864468864469,
+        "false_alarm": 0.0,
+        "mae_m": 0.06097986483019481,
+        "p95_m": 0.10418373818836332,
+        "first_detection_m": 1.8000000000000003,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.7684754521963825,
+        "recall_critical": 0.9010989010989011,
+        "false_alarm": 0.008130081300813009,
+        "mae_m": 0.10948090467637911,
+        "p95_m": 0.2804147013028462,
+        "first_detection_m": 2.666666666666667,
+        "missed_critical_sequences": 3,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.8201550387596899,
+        "recall_critical": 0.9194139194139194,
+        "false_alarm": 0.03048780487804878,
+        "mae_m": 0.11768947756232837,
+        "p95_m": 0.2928216449419651,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 2,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    },
+    "dirty lens": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.6253229974160207,
+        "recall_critical": 0.9413919413919414,
+        "false_alarm": 0.0,
+        "mae_m": 0.05442702508175209,
+        "p95_m": 0.09794383336130315,
+        "first_detection_m": 1.8000000000000003,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.80671834625323,
+        "recall_critical": 0.9102564102564102,
+        "false_alarm": 0.0350609756097561,
+        "mae_m": 0.13568430606712517,
+        "p95_m": 0.4449968814849856,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 3,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.7968992248062016,
+        "recall_critical": 0.9084249084249084,
+        "false_alarm": 0.021341463414634148,
+        "mae_m": 0.13475260908243916,
+        "p95_m": 0.3404304981231677,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 3,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    },
+    "road spray": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.4888888888888889,
+        "recall_critical": 0.9395604395604396,
+        "false_alarm": 0.015752032520325202,
+        "mae_m": 0.0777318277645449,
+        "p95_m": 0.17775134842525817,
+        "first_detection_m": 1.666666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.9935946707660773
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.682687338501292,
+        "recall_critical": 0.9102564102564102,
+        "false_alarm": 0.041666666666666664,
+        "mae_m": 0.1669274171877773,
+        "p95_m": 0.5337311347325642,
+        "first_detection_m": 2.3333333333333335,
+        "missed_critical_sequences": 3,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.6940568475452197,
+        "recall_critical": 0.9047619047619048,
+        "false_alarm": 0.061483739837398375,
+        "mae_m": 0.1673155846290121,
+        "p95_m": 0.4587584829330434,
+        "first_detection_m": 2.466666666666667,
+        "missed_critical_sequences": 3,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    },
+    "ramp": {
+      "rules": {
+        "frames": 3903,
+        "recall": 0.7540051679586564,
+        "recall_critical": 0.9706959706959707,
+        "false_alarm": 0.0,
+        "mae_m": 0.05652521317026498,
+        "p95_m": 0.09547048495169719,
+        "first_detection_m": 2.3333333333333335,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml": {
+        "frames": 3903,
+        "recall": 0.8196382428940568,
+        "recall_critical": 0.9084249084249084,
+        "false_alarm": 0.007621951219512195,
+        "mae_m": 0.11716958746758756,
+        "p95_m": 0.33744440476099624,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 1,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3903,
+        "recall": 0.9886304909560724,
+        "recall_critical": 0.9981684981684982,
+        "false_alarm": 0.788109756097561,
+        "mae_m": 0.278309883741494,
+        "p95_m": 0.9659280665715536,
+        "first_detection_m": 3.0,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 45,
+        "degraded": 0.0
+      }
+    }
+  },
+  "by_target": {
+    "wall": {
+      "rules": {
+        "frames": 732,
+        "recall": 0.9321705426356589,
+        "recall_critical": 1.0,
+        "false_alarm": 0.018518518518518517,
+        "mae_m": 0.05071923177426784,
+        "p95_m": 0.06261129394592801,
+        "first_detection_m": 2.9333333333333336,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 12,
+        "degraded": 0.14207650273224043
+      },
+      "ml": {
+        "frames": 732,
+        "recall": 0.9515503875968992,
+        "recall_critical": 1.0,
+        "false_alarm": 0.018518518518518517,
+        "mae_m": 0.06496643991755195,
+        "p95_m": 0.13744702339172332,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 12,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 732,
+        "recall": 0.9651162790697675,
+        "recall_critical": 1.0,
+        "false_alarm": 0.004629629629629629,
+        "mae_m": 0.10621132070679887,
+        "p95_m": 0.16883876323699917,
+        "first_detection_m": 2.9000000000000004,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 12,
+        "degraded": 0.0
+      }
+    },
+    "pole": {
+      "rules": {
+        "frames": 1830,
+        "recall": 0.562015503875969,
+        "recall_critical": 0.8518518518518519,
+        "false_alarm": 0.0,
+        "mae_m": 0.062161999311073184,
+        "p95_m": 0.09070731493119466,
+        "first_detection_m": 1.8333333333333335,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 18,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 1830,
+        "recall": 0.6744186046511628,
+        "recall_critical": 0.8425925925925926,
+        "false_alarm": 0.003787878787878788,
+        "mae_m": 0.16320047001348442,
+        "p95_m": 0.4451992062727609,
+        "first_detection_m": 2.1333333333333333,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 18,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 1830,
+        "recall": 0.727390180878553,
+        "recall_critical": 0.8703703703703703,
+        "false_alarm": 0.1543560606060606,
+        "mae_m": 0.19737789687353727,
+        "p95_m": 0.5818617502848306,
+        "first_detection_m": 2.3333333333333335,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 18,
+        "degraded": 0.0
+      }
+    },
+    "child": {
+      "rules": {
+        "frames": 3660,
+        "recall": 0.5891472868217055,
+        "recall_critical": 0.9423076923076923,
+        "false_alarm": 0.000946969696969697,
+        "mae_m": 0.06495666807998259,
+        "p95_m": 0.11009912560347873,
+        "first_detection_m": 1.7333333333333336,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 3660,
+        "recall": 0.7267441860465116,
+        "recall_critical": 0.9465811965811965,
+        "false_alarm": 0.0,
+        "mae_m": 0.12458359442375314,
+        "p95_m": 0.3349806213378903,
+        "first_detection_m": 2.4000000000000004,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3660,
+        "recall": 0.7687338501291989,
+        "recall_critical": 0.9465811965811965,
+        "false_alarm": 0.1571969696969697,
+        "mae_m": 0.16738580239002768,
+        "p95_m": 0.5006620395183559,
+        "first_detection_m": 2.7,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      }
+    },
+    "adult": {
+      "rules": {
+        "frames": 3660,
+        "recall": 0.6782945736434108,
+        "recall_critical": 0.9907407407407407,
+        "false_alarm": 0.004261363636363636,
+        "mae_m": 0.06759836749052293,
+        "p95_m": 0.13517051335249125,
+        "first_detection_m": 2.1333333333333333,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 3660,
+        "recall": 0.8430232558139535,
+        "recall_critical": 0.9884259259259259,
+        "false_alarm": 0.005208333333333333,
+        "mae_m": 0.12652103757568997,
+        "p95_m": 0.3455838807423906,
+        "first_detection_m": 2.666666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3660,
+        "recall": 0.8688630490956072,
+        "recall_critical": 0.9907407407407407,
+        "false_alarm": 0.15293560606060605,
+        "mae_m": 0.15580014461035166,
+        "p95_m": 0.40654498577117887,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      }
+    },
+    "bin": {
+      "rules": {
+        "frames": 3660,
+        "recall": 0.710594315245478,
+        "recall_critical": 1.0,
+        "false_alarm": 0.005208333333333333,
+        "mae_m": 0.051784939323456014,
+        "p95_m": 0.07309831641041271,
+        "first_detection_m": 2.2333333333333334,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 3660,
+        "recall": 0.8901808785529716,
+        "recall_critical": 1.0,
+        "false_alarm": 0.015625,
+        "mae_m": 0.10876307495994499,
+        "p95_m": 0.33027525186538675,
+        "first_detection_m": 2.7666666666666666,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3660,
+        "recall": 0.9192506459948321,
+        "recall_critical": 1.0,
+        "false_alarm": 0.16619318181818182,
+        "mae_m": 0.14159739436631896,
+        "p95_m": 0.4383410167694085,
+        "first_detection_m": 2.9000000000000004,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      }
+    },
+    "bicycle": {
+      "rules": {
+        "frames": 3660,
+        "recall": 0.7600775193798449,
+        "recall_critical": 1.0,
+        "false_alarm": 0.001851851851851852,
+        "mae_m": 0.052635912840069445,
+        "p95_m": 0.06419346283229743,
+        "first_detection_m": 2.4000000000000004,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 60,
+        "degraded": 0.16530054644808742
+      },
+      "ml": {
+        "frames": 3660,
+        "recall": 0.9096899224806202,
+        "recall_critical": 1.0,
+        "false_alarm": 0.07592592592592592,
+        "mae_m": 0.10220126718210736,
+        "p95_m": 0.2975706974665324,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 60,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3660,
+        "recall": 0.931782945736434,
+        "recall_critical": 1.0,
+        "false_alarm": 0.16666666666666666,
+        "mae_m": 0.131853422928339,
+        "p95_m": 0.352594691912333,
+        "first_detection_m": 2.866666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 60,
+        "degraded": 0.0
+      }
+    },
+    "car_bumper": {
+      "rules": {
+        "frames": 1830,
+        "recall": 0.9480620155038759,
+        "recall_critical": 1.0,
+        "false_alarm": 0.0,
+        "mae_m": 0.04307243406105574,
+        "p95_m": 0.05975998013506645,
+        "first_detection_m": 2.9333333333333336,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 30,
+        "degraded": 0.16557377049180327
+      },
+      "ml": {
+        "frames": 1830,
+        "recall": 0.9527131782945737,
+        "recall_critical": 1.0,
+        "false_alarm": 0.11851851851851852,
+        "mae_m": 0.09227713855957957,
+        "p95_m": 0.23283866246541327,
+        "first_detection_m": 2.9000000000000004,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 30,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 1830,
+        "recall": 0.9798449612403101,
+        "recall_critical": 1.0,
+        "false_alarm": 0.1685185185185185,
+        "mae_m": 0.12191861836939161,
+        "p95_m": 0.2765403890609738,
+        "first_detection_m": 3.0,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 30,
+        "degraded": 0.0
+      }
+    },
+    "curb": {
+      "rules": {
+        "frames": 366,
+        "recall": 0.12790697674418605,
+        "recall_critical": 0.4027777777777778,
+        "false_alarm": 0.0,
+        "mae_m": 0.17805950032723386,
+        "p95_m": 0.30879549251354554,
+        "first_detection_m": 0.40000000000000036,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 6,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 366,
+        "recall": 0.8333333333333334,
+        "recall_critical": 0.9861111111111112,
+        "false_alarm": 0.018518518518518517,
+        "mae_m": 0.11197428014851345,
+        "p95_m": 0.29889123797416656,
+        "first_detection_m": 2.8000000000000003,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 6,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 366,
+        "recall": 0.9457364341085271,
+        "recall_critical": 0.9861111111111112,
+        "false_alarm": 0.1574074074074074,
+        "mae_m": 0.19808805624399667,
+        "p95_m": 0.8214332902431486,
+        "first_detection_m": 2.9333333333333336,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 6,
+        "degraded": 0.0
+      }
+    },
+    "low_box": {
+      "rules": {
+        "frames": 3660,
+        "recall": 0.34108527131782945,
+        "recall_critical": 0.9143518518518519,
+        "false_alarm": 0.0014204545454545455,
+        "mae_m": 0.1066645915338395,
+        "p95_m": 0.26778566275958876,
+        "first_detection_m": 1.2000000000000002,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 36,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 3660,
+        "recall": 0.39341085271317827,
+        "recall_critical": 0.4675925925925926,
+        "false_alarm": 0.002840909090909091,
+        "mae_m": 0.21737903623745347,
+        "p95_m": 0.6745837656656899,
+        "first_detection_m": 1.7000000000000002,
+        "missed_critical_sequences": 13,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 3660,
+        "recall": 0.5445736434108527,
+        "recall_critical": 0.6134259259259259,
+        "false_alarm": 0.14630681818181818,
+        "mae_m": 0.29933892010275476,
+        "p95_m": 1.0314320429166157,
+        "first_detection_m": 2.4000000000000004,
+        "missed_critical_sequences": 11,
+        "critical_sequences": 36,
+        "degraded": 0.0
+      }
+    },
+    "no obstacle": {
+      "rules": {
+        "frames": 360,
+        "recall": NaN,
+        "recall_critical": NaN,
+        "false_alarm": 0.0,
+        "mae_m": NaN,
+        "p95_m": NaN,
+        "first_detection_m": NaN,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 0,
+        "degraded": 0.16666666666666666
+      },
+      "ml": {
+        "frames": 360,
+        "recall": NaN,
+        "recall_critical": NaN,
+        "false_alarm": 0.0,
+        "mae_m": NaN,
+        "p95_m": NaN,
+        "first_detection_m": NaN,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 0,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 360,
+        "recall": NaN,
+        "recall_critical": NaN,
+        "false_alarm": 0.16666666666666666,
+        "mae_m": NaN,
+        "p95_m": NaN,
+        "first_detection_m": NaN,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 0,
+        "degraded": 0.0
+      }
+    },
+    "dark targets": {
+      "rules": {
+        "frames": 9516,
+        "recall": 0.5271317829457365,
+        "recall_critical": 0.9558599695585996,
+        "false_alarm": 0.003078817733990148,
+        "mae_m": 0.06558114428542557,
+        "p95_m": 0.12772236380183502,
+        "first_detection_m": 1.666666666666667,
+        "missed_critical_sequences": 0,
+        "critical_sequences": 108,
+        "degraded": 0.16614123581336696
+      },
+      "ml": {
+        "frames": 9516,
+        "recall": 0.6785099052540913,
+        "recall_critical": 0.834855403348554,
+        "false_alarm": 0.020320197044334975,
+        "mae_m": 0.1374208404385928,
+        "p95_m": 0.42930394808451333,
+        "first_detection_m": 2.533333333333333,
+        "missed_critical_sequences": 13,
+        "critical_sequences": 108,
+        "degraded": 0.0
+      },
+      "ml_no_ramp_training": {
+        "frames": 9516,
+        "recall": 0.7319121447028424,
+        "recall_critical": 0.8614916286149162,
+        "false_alarm": 0.17036124794745483,
+        "mae_m": 0.1927683023558511,
+        "p95_m": 0.6124258224169411,
+        "first_detection_m": 2.7333333333333334,
+        "missed_critical_sequences": 11,
+        "critical_sequences": 108,
+        "degraded": 0.0
+      }
+    }
+  },
+  "overall": {
+    "rules": {
+      "frames": 23418,
+      "recall": 0.6652024117140396,
+      "recall_critical": 0.9563492063492064,
+      "false_alarm": 0.002625338753387534,
+      "mae_m": 0.0591363589758187,
+      "p95_m": 0.1025627764887572,
+      "first_detection_m": 2.1333333333333333,
+      "missed_critical_sequences": 0,
+      "critical_sequences": 270,
+      "degraded": 0.16559911179434622
+    },
+    "ml": {
+      "frames": 23418,
+      "recall": 0.794229112833764,
+      "recall_critical": 0.9099511599511599,
+      "false_alarm": 0.01744579945799458,
+      "mae_m": 0.11733699848942931,
+      "p95_m": 0.33907632827758816,
+      "first_detection_m": 2.7333333333333334,
+      "missed_critical_sequences": 13,
+      "critical_sequences": 270,
+      "degraded": 0.0
+    },
+    "ml_no_ramp_training": {
+      "frames": 23418,
+      "recall": 0.8418604651162791,
+      "recall_critical": 0.9313186813186813,
+      "false_alarm": 0.15472560975609756,
+      "mae_m": 0.1581755006025077,
+      "p95_m": 0.4638756004969277,
+      "first_detection_m": 2.866666666666667,
+      "missed_critical_sequences": 11,
+      "critical_sequences": 270,
+      "degraded": 0.0
+    }
+  },
+  "concepts": {
+    "2x 8x8 dToF 60deg (lamps)": {
+      "coverage_child_night": 0.9378787878787879,
+      "coverage_dark_child_sun": 0.39090909090909093,
+      "coverage_pole": 0.5606060606060606,
+      "false_alarm": 0.001557632398753894,
+      "mae_m": 0.06262915904539629,
+      "recall_critical": 0.8866666666666667,
+      "cost": "medium",
+      "complexity": "medium",
+      "data": "2 x 64 zones @ 15 Hz, I2C"
+    },
+    "2x 8x8 dToF 45deg (lamps)": {
+      "coverage_child_night": 0.9045454545454545,
+      "coverage_dark_child_sun": 0.5227272727272727,
+      "coverage_pole": 0.6181818181818182,
+      "false_alarm": 0.009086188992731049,
+      "mae_m": 0.06904293014094279,
+      "recall_critical": 0.8066666666666666,
+      "cost": "medium",
+      "complexity": "medium",
+      "data": "2 x 64 zones @ 15 Hz, I2C"
+    },
+    "1x 8x8 dToF (centre)": {
+      "coverage_child_night": 0.7106060606060606,
+      "coverage_dark_child_sun": 0.25303030303030305,
+      "coverage_pole": 0.3484848484848485,
+      "false_alarm": 0.002336448598130841,
+      "mae_m": 0.07709396393494226,
+      "recall_critical": 0.5033333333333333,
+      "cost": "low-medium",
+      "complexity": "medium",
+      "data": "64 zones @ 15 Hz, I2C"
+    },
+    "2x 4x4 dToF (lamps)": {
+      "coverage_child_night": 0.8727272727272727,
+      "coverage_dark_child_sun": 0.3924242424242424,
+      "coverage_pole": 0.5196969696969697,
+      "false_alarm": 0.004932502596053998,
+      "mae_m": 0.0851929855822591,
+      "recall_critical": 0.7933333333333333,
+      "cost": "medium",
+      "complexity": "medium",
+      "data": "2 x 16 zones @ 60 Hz, I2C"
+    },
+    "2x single-zone ToF": {
+      "coverage_child_night": 0.7454545454545455,
+      "coverage_dark_child_sun": 0.3409090909090909,
+      "coverage_pole": 0.6287878787878788,
+      "false_alarm": 0.04127725856697819,
+      "mae_m": 0.15721624021875993,
+      "recall_critical": 0.67,
+      "cost": "low",
+      "complexity": "low",
+      "data": "2 distances, I2C"
+    },
+    "2x IR triangulation": {
+      "coverage_child_night": 0.12878787878787878,
+      "coverage_dark_child_sun": 0.0,
+      "coverage_pole": 0.04696969696969697,
+      "false_alarm": 0.0,
+      "mae_m": 0.0669326110147244,
+      "recall_critical": 0.5155555555555555,
+      "cost": "very low",
+      "complexity": "very low",
+      "data": "2 analog voltages"
+    }
+  },
+  "runtime_s": 393.0
+}

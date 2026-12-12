@@ -1,0 +1,17 @@
+[project]
+name = "tofrear"
+version = "1.0.0"
+description = "Time-of-Flight obstacle detection for automotive rear lamps: sensor model, rule-based vs. ML detection, embedded C port"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7", "imageio>=2.30", "pillow>=10"]
+
+[project.optional-dependencies]
+ml = ["torch>=2.1"]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["tofrear"]
